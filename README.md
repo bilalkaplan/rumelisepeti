@@ -2,6 +2,9 @@
 
 **BLG331 - Web Teknolojileri Dönem Projesi** kapsamında React JS (Vite), React Router, Context API (`CartContext`), saf CSS (CSS Değişkenleri) ve Local Storage kullanılarak geliştirilmiş online restoran sipariş platformudur.
 
+- **Canlı Demo:** [https://rumelisepeti.vercel.app](https://rumelisepeti.vercel.app)
+- **GitHub Deposu:** [https://github.com/bilalkaplan/rumelisepeti](https://github.com/bilalkaplan/rumelisepeti)
+
 ## Özellikler
 
 - **Ana Sayfa (`/`):** Restoran tanıtım banner'ı, arama çubuğu, 6 kategoriye hızlı erişim kartları, kopyalanabilir kupon kodlu kampanya alanı ve popüler ürünler.
