@@ -1,0 +1,489 @@
+[
+  {
+    "id": 1,
+    "name": "İskender Kebap",
+    "description": "Tereyağlı sıcak pide üzerinde yaprak dana döner, domates sosu, közlenmiş biber ve yoğurt ile servis edilir.",
+    "image": "/images/products/iskender.jpg",
+    "category": "Ana Yemekler",
+    "price": 395,
+    "sizes": [
+      { "name": "Küçük (120g)", "price": 345 },
+      { "name": "Orta (160g)", "price": 395 },
+      { "name": "Büyük (220g)", "price": 475 }
+    ],
+    "extras": [
+      { "name": "Ekstra Tereyağı", "price": 35 },
+      { "name": "Ekstra Süzme Yoğurt", "price": 30 },
+      { "name": "Közlenmiş Biber & Domates", "price": 25 }
+    ],
+    "nutrition": { "calories": 780, "protein": 44, "carbs": 52, "fat": 42 },
+    "isPopular": true,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 2,
+    "name": "Izgara Kasap Köfte",
+    "description": "Izgarada pişmiş dana kasap köfte, bulgur pilavı, piyaz, közlenmiş domates ve lavaş ile.",
+    "image": "/images/products/kofte.jpg",
+    "category": "Ana Yemekler",
+    "price": 325,
+    "sizes": [
+      { "name": "Tek Porsiyon (180g)", "price": 325 },
+      { "name": "1.5 Porsiyon (270g)", "price": 430 }
+    ],
+    "extras": [
+      { "name": "Kaşar Sosu", "price": 35 },
+      { "name": "Acı Ezme", "price": 25 },
+      { "name": "Patates Kızartması", "price": 55 }
+    ],
+    "nutrition": { "calories": 650, "protein": 41, "carbs": 38, "fat": 34 },
+    "isPopular": true,
+    "isNew": false,
+    "discount": 10
+  },
+  {
+    "id": 3,
+    "name": "Izgara Tavuk Şiş",
+    "description": "Kekik ve zeytinyağı ile marine edilmiş ızgara tavuk şiş, pilav ve mevsim sebzeleri ile.",
+    "image": "/images/products/tavuk-sis.jpg",
+    "category": "Ana Yemekler",
+    "price": 285,
+    "sizes": [
+      { "name": "Normal Porsiyon", "price": 285 },
+      { "name": "Büyük Porsiyon", "price": 365 }
+    ],
+    "extras": [
+      { "name": "Sarımsaklı Yoğurt Sos", "price": 25 },
+      { "name": "Ekstra Izgara Sebze", "price": 40 }
+    ],
+    "nutrition": { "calories": 540, "protein": 48, "carbs": 42, "fat": 18 },
+    "isPopular": false,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 4,
+    "name": "Fırın Somon",
+    "description": "Limon ve dereotu ile fırınlanmış somon fileto, fırın patates ve roka salatası eşliğinde.",
+    "image": "/images/products/somon.jpg",
+    "category": "Ana Yemekler",
+    "price": 465,
+    "sizes": [
+      { "name": "Standart (200g)", "price": 465 },
+      { "name": "Büyük (280g)", "price": 565 }
+    ],
+    "extras": [
+      { "name": "Avokado Dilimleri", "price": 55 },
+      { "name": "Tereyağı Sos", "price": 30 }
+    ],
+    "nutrition": { "calories": 610, "protein": 46, "carbs": 26, "fat": 35 },
+    "isPopular": false,
+    "isNew": true,
+    "discount": 0
+  },
+  {
+    "id": 5,
+    "name": "Classic Cheeseburger",
+    "description": "160g dana köfte, eritilmiş cheddar peyniri, karamelize soğan, turşu ve burger sosu; patates kızartması ile.",
+    "image": "/images/products/classic-cheeseburger.jpg",
+    "category": "Burgerler",
+    "price": 310,
+    "sizes": [
+      { "name": "Küçük (120g)", "price": 265 },
+      { "name": "Orta (160g)", "price": 310 },
+      { "name": "Büyük (240g Double)", "price": 390 }
+    ],
+    "extras": [
+      { "name": "Ekstra Peynir", "price": 35 },
+      { "name": "Dana Bacon", "price": 55 },
+      { "name": "Jalapeno Biber", "price": 20 },
+      { "name": "Trüf Mayonez", "price": 30 }
+    ],
+    "nutrition": { "calories": 760, "protein": 38, "carbs": 54, "fat": 42 },
+    "isPopular": true,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 6,
+    "name": "Mantarlı Burger",
+    "description": "Sote mantar, eritilmiş peynir, karamelize soğan ve sarımsaklı mayonez ile hazırlanan dana burger.",
+    "image": "/images/products/truffle-burger.jpg",
+    "category": "Burgerler",
+    "price": 355,
+    "sizes": [
+      { "name": "Orta (160g)", "price": 355 },
+      { "name": "Büyük (240g Double)", "price": 440 }
+    ],
+    "extras": [
+      { "name": "Ekstra Peynir", "price": 35 },
+      { "name": "Dana Bacon", "price": 55 },
+      { "name": "Karamelize Soğan", "price": 25 }
+    ],
+    "nutrition": { "calories": 820, "protein": 40, "carbs": 56, "fat": 48 },
+    "isPopular": true,
+    "isNew": true,
+    "discount": 0
+  },
+  {
+    "id": 7,
+    "name": "Çıtır Tavuk Burger",
+    "description": "Çıtır paneli tavuk, lahana salatası, kornişon turşu ve ballı hardal sosu ile.",
+    "image": "/images/products/crispy-chicken-burger.jpg",
+    "category": "Burgerler",
+    "price": 275,
+    "sizes": [
+      { "name": "Orta", "price": 275 },
+      { "name": "Büyük", "price": 335 }
+    ],
+    "extras": [
+      { "name": "Ekstra Peynir", "price": 35 },
+      { "name": "Acı Sos", "price": 20 },
+      { "name": "Soğan Halkası (4 Adet)", "price": 45 }
+    ],
+    "nutrition": { "calories": 690, "protein": 34, "carbs": 62, "fat": 32 },
+    "isPopular": false,
+    "isNew": false,
+    "discount": 15
+  },
+  {
+    "id": 8,
+    "name": "BBQ Bacon Burger",
+    "description": "Barbekü sos, çıtır soğan halkası, füme dana bacon ve çift kat cheddar peyniri ile.",
+    "image": "/images/products/bbq-burger.jpg",
+    "category": "Burgerler",
+    "price": 365,
+    "sizes": [
+      { "name": "Orta (160g)", "price": 365 },
+      { "name": "Büyük (240g Double)", "price": 455 }
+    ],
+    "extras": [
+      { "name": "Ekstra Peynir", "price": 35 },
+      { "name": "Dana Bacon", "price": 55 },
+      { "name": "Jalapeno Biber", "price": 20 }
+    ],
+    "nutrition": { "calories": 860, "protein": 43, "carbs": 58, "fat": 50 },
+    "isPopular": false,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 9,
+    "name": "Pizza Margherita",
+    "description": "İnce hamur üzerinde domates sosu, taze mozzarella peyniri, fesleğen yaprakları ve zeytinyağı.",
+    "image": "/images/products/margherita.jpg",
+    "category": "Pizzalar",
+    "price": 295,
+    "sizes": [
+      { "name": "Küçük (24 cm)", "price": 245 },
+      { "name": "Orta (30 cm)", "price": 295 },
+      { "name": "Büyük (36 cm)", "price": 365 }
+    ],
+    "extras": [
+      { "name": "Ekstra Mozzarella", "price": 45 },
+      { "name": "Taze Roka & Parmesan", "price": 35 },
+      { "name": "Kurutulmuş Domates", "price": 30 }
+    ],
+    "nutrition": { "calories": 720, "protein": 28, "carbs": 84, "fat": 28 },
+    "isPopular": true,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 10,
+    "name": "Pepperoni Pizza",
+    "description": "Dana pepperoni dilimleri, mozzarella peyniri, domates sosu ve kekik ile.",
+    "image": "/images/products/pepperoni.jpg",
+    "category": "Pizzalar",
+    "price": 345,
+    "sizes": [
+      { "name": "Küçük (24 cm)", "price": 295 },
+      { "name": "Orta (30 cm)", "price": 345 },
+      { "name": "Büyük (36 cm)", "price": 420 }
+    ],
+    "extras": [
+      { "name": "Ekstra Pepperoni", "price": 55 },
+      { "name": "Jalapeno Biber", "price": 20 },
+      { "name": "Ekstra Mozzarella", "price": 45 }
+    ],
+    "nutrition": { "calories": 840, "protein": 34, "carbs": 82, "fat": 40 },
+    "isPopular": true,
+    "isNew": true,
+    "discount": 10
+  },
+  {
+    "id": 11,
+    "name": "Dört Peynirli Pizza",
+    "description": "Mozzarella, rokfor, kaşar ve parmesan peynirleriyle hazırlanan zengin peynirli pizza.",
+    "image": "/images/products/quattro-formaggi.jpg",
+    "category": "Pizzalar",
+    "price": 340,
+    "sizes": [
+      { "name": "Küçük (24 cm)", "price": 290 },
+      { "name": "Orta (30 cm)", "price": 340 },
+      { "name": "Büyük (36 cm)", "price": 415 }
+    ],
+    "extras": [
+      { "name": "Ceviz İçi", "price": 35 },
+      { "name": "Ekstra Mozzarella", "price": 45 }
+    ],
+    "nutrition": { "calories": 870, "protein": 36, "carbs": 78, "fat": 45 },
+    "isPopular": false,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 12,
+    "name": "Karışık Sucuklu Pizza",
+    "description": "Dana sucuk, köz biber, siyah zeytin, mantar, mısır ve mozzarella peyniri.",
+    "image": "/images/products/sucuklu-pizza.jpg",
+    "category": "Pizzalar",
+    "price": 350,
+    "sizes": [
+      { "name": "Küçük (24 cm)", "price": 300 },
+      { "name": "Orta (30 cm)", "price": 350 },
+      { "name": "Büyük (36 cm)", "price": 425 }
+    ],
+    "extras": [
+      { "name": "Ekstra Sucuk", "price": 55 },
+      { "name": "Mısır", "price": 20 },
+      { "name": "Sarımsaklı Sos", "price": 25 }
+    ],
+    "nutrition": { "calories": 850, "protein": 35, "carbs": 80, "fat": 42 },
+    "isPopular": false,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 13,
+    "name": "Tavuklu Sezar Salata",
+    "description": "Göbek marul, ızgara tavuk dilimleri, kruton ekmek, parmesan ve Sezar sosu.",
+    "image": "/images/products/sezar-salata.jpg",
+    "category": "Salatalar",
+    "price": 245,
+    "sizes": [
+      { "name": "Normal Kase", "price": 245 },
+      { "name": "Büyük Kase", "price": 305 }
+    ],
+    "extras": [
+      { "name": "Ekstra Izgara Tavuk", "price": 65 },
+      { "name": "Avokado", "price": 50 }
+    ],
+    "nutrition": { "calories": 420, "protein": 34, "carbs": 20, "fat": 22 },
+    "isPopular": true,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 14,
+    "name": "Akdeniz Salatası",
+    "description": "Beyaz peynir, siyah zeytin, çeri domates, salatalık, kırmızı soğan ve zeytinyağı.",
+    "image": "/images/products/akdeniz-salata.jpg",
+    "category": "Salatalar",
+    "price": 195,
+    "sizes": [
+      { "name": "Normal Kase", "price": 195 },
+      { "name": "Büyük Kase", "price": 245 }
+    ],
+    "extras": [
+      { "name": "Ekstra Beyaz Peynir", "price": 40 },
+      { "name": "Ceviz İçi", "price": 35 }
+    ],
+    "nutrition": { "calories": 310, "protein": 13, "carbs": 16, "fat": 22 },
+    "isPopular": false,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 15,
+    "name": "Avokadolu Kinoa Salatası",
+    "description": "Haşlanmış kinoa, avokado, nohut, mevsim yeşillikleri ve limonlu zeytinyağı sosu.",
+    "image": "/images/products/kinoa-salata.jpg",
+    "category": "Salatalar",
+    "price": 260,
+    "sizes": [
+      { "name": "Normal Kase", "price": 260 },
+      { "name": "Büyük Kase", "price": 320 }
+    ],
+    "extras": [
+      { "name": "Izgara Hellim", "price": 55 },
+      { "name": "Haşlanmış Yumurta", "price": 25 }
+    ],
+    "nutrition": { "calories": 460, "protein": 18, "carbs": 44, "fat": 24 },
+    "isPopular": false,
+    "isNew": true,
+    "discount": 0
+  },
+  {
+    "id": 16,
+    "name": "Ton Balıklı Salata",
+    "description": "Mevsim yeşillikleri, zeytinyağlı ton balığı, mısır, kırmızı soğan ve limon sosu.",
+    "image": "/images/products/ton-balik-salata.jpg",
+    "category": "Salatalar",
+    "price": 255,
+    "sizes": [
+      { "name": "Normal Kase", "price": 255 },
+      { "name": "Büyük Kase", "price": 315 }
+    ],
+    "extras": [
+      { "name": "Avokado", "price": 50 },
+      { "name": "Kruton Ekmek", "price": 20 }
+    ],
+    "nutrition": { "calories": 390, "protein": 32, "carbs": 14, "fat": 23 },
+    "isPopular": false,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 17,
+    "name": "Yayık Ayran",
+    "description": "Soğuk, bol köpüklü günlük yayık ayran.",
+    "image": "/images/products/ayran.jpg",
+    "category": "İçecekler",
+    "price": 55,
+    "sizes": [
+      { "name": "Küçük (250 ml)", "price": 55 },
+      { "name": "Büyük (400 ml)", "price": 75 }
+    ],
+    "extras": [
+      { "name": "Taze Nane", "price": 5 }
+    ],
+    "nutrition": { "calories": 110, "protein": 6, "carbs": 8, "fat": 6 },
+    "isPopular": true,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 18,
+    "name": "Ev Yapımı Naneli Limonata",
+    "description": "Taze sıkılmış limon suyu ve taze nane ile hazırlanan soğuk limonata.",
+    "image": "/images/products/limonata.jpg",
+    "category": "İçecekler",
+    "price": 85,
+    "sizes": [
+      { "name": "Orta (330 ml)", "price": 85 },
+      { "name": "Büyük (500 ml)", "price": 110 }
+    ],
+    "extras": [
+      { "name": "Çilek Püresi", "price": 20 },
+      { "name": "Az Şekerli", "price": 0 }
+    ],
+    "nutrition": { "calories": 135, "protein": 0, "carbs": 34, "fat": 0 },
+    "isPopular": true,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 19,
+    "name": "Iced Latte",
+    "description": "Çift shot espresso, soğuk süt ve buz ile hazırlanır.",
+    "image": "/images/products/iced-latte.jpg",
+    "category": "İçecekler",
+    "price": 115,
+    "sizes": [
+      { "name": "Orta (350 ml)", "price": 115 },
+      { "name": "Büyük (450 ml)", "price": 135 }
+    ],
+    "extras": [
+      { "name": "Yulaf Sütü", "price": 25 },
+      { "name": "Vanilya Şurubu", "price": 20 },
+      { "name": "Ekstra Espresso", "price": 30 }
+    ],
+    "nutrition": { "calories": 140, "protein": 7, "carbs": 14, "fat": 6 },
+    "isPopular": false,
+    "isNew": true,
+    "discount": 0
+  },
+  {
+    "id": 20,
+    "name": "Türk Kahvesi",
+    "description": "Orta kavrum geleneksel Türk kahvesi, yanında lokum ve su ile.",
+    "image": "/images/products/turk-kahvesi.jpg",
+    "category": "İçecekler",
+    "price": 75,
+    "sizes": [
+      { "name": "Tek Fincan", "price": 75 },
+      { "name": "Duble Fincan", "price": 105 }
+    ],
+    "extras": [
+      { "name": "Damla Sakızlı", "price": 15 }
+    ],
+    "nutrition": { "calories": 25, "protein": 0, "carbs": 5, "fat": 0 },
+    "isPopular": false,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 21,
+    "name": "Fıstıklı Künefe",
+    "description": "Sıcak servis edilen çıtır kadayıf, tuzsuz peynir ve bol Antep fıstığı ile.",
+    "image": "/images/products/kunefe.jpg",
+    "category": "Tatlılar",
+    "price": 215,
+    "sizes": [
+      { "name": "Tek Kişilik", "price": 215 },
+      { "name": "İki Kişilik", "price": 395 }
+    ],
+    "extras": [
+      { "name": "Kaymak", "price": 45 },
+      { "name": "Dondurma", "price": 40 }
+    ],
+    "nutrition": { "calories": 520, "protein": 11, "carbs": 68, "fat": 23 },
+    "isPopular": true,
+    "isNew": false,
+    "discount": 0
+  },
+  {
+    "id": 22,
+    "name": "San Sebastian Cheesecake",
+    "description": "Kremamsı dokulu cheesecake, yanında sıcak çikolata sosu ile servis edilir.",
+    "image": "/images/products/san-sebastian.jpg",
+    "category": "Tatlılar",
+    "price": 195,
+    "sizes": [],
+    "extras": [
+      { "name": "Ekstra Çikolata Sos", "price": 35 },
+      { "name": "Çilek Dilimleri", "price": 30 }
+    ],
+    "nutrition": { "calories": 480, "protein": 9, "carbs": 42, "fat": 31 },
+    "isPopular": true,
+    "isNew": true,
+    "discount": 0
+  },
+  {
+    "id": 23,
+    "name": "Tiramisu",
+    "description": "Kahve ile ıslatılmış kedi dili bisküvi, mascarpone kreması ve kakao.",
+    "image": "/images/products/tiramisu.jpg",
+    "category": "Tatlılar",
+    "price": 185,
+    "sizes": [],
+    "extras": [
+      { "name": "Ekstra Kakao", "price": 0 }
+    ],
+    "nutrition": { "calories": 430, "protein": 8, "carbs": 46, "fat": 24 },
+    "isPopular": false,
+    "isNew": false,
+    "discount": 10
+  },
+  {
+    "id": 24,
+    "name": "Fıstıklı Baklava (4 Dilim)",
+    "description": "İnce açılmış yufka, tereyağı ve Antep fıstığı ile çıtır baklava.",
+    "image": "/images/products/baklava.jpg",
+    "category": "Tatlılar",
+    "price": 230,
+    "sizes": [
+      { "name": "4 Dilim", "price": 230 },
+      { "name": "8 Dilim", "price": 430 }
+    ],
+    "extras": [
+      { "name": "Dondurma", "price": 40 }
+    ],
+    "nutrition": { "calories": 560, "protein": 9, "carbs": 66, "fat": 29 },
+    "isPopular": false,
+    "isNew": false,
+    "discount": 0
+  }
+]

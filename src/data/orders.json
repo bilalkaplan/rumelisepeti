@@ -1,0 +1,92 @@
+[
+  {
+    "id": "ord-1001",
+    "orderNumber": "RS-2026-4812",
+    "date": "2026-11-22T19:40:00",
+    "status": "Teslim Edildi",
+    "items": [
+      {
+        "productId": 5,
+        "name": "Classic Cheeseburger",
+        "image": "/images/products/classic-cheeseburger.jpg",
+        "quantity": 2,
+        "size": "Büyük (240g Double)",
+        "extras": ["Ekstra Peynir", "Dana Bacon"],
+        "note": "Turşusu bol olsun",
+        "price": 480
+      },
+      {
+        "productId": 18,
+        "name": "Ev Yapımı Naneli Limonata",
+        "image": "/images/products/limonata.jpg",
+        "quantity": 2,
+        "size": "Orta (330 ml)",
+        "extras": [],
+        "note": "",
+        "price": 85
+      }
+    ],
+    "address": {
+      "firstName": "Ahmet",
+      "lastName": "Yılmaz",
+      "phone": "0500 000 00 01",
+      "city": "İstanbul",
+      "district": "Silivri",
+      "neighborhood": "Yeni Mahalle",
+      "fullAddress": "Üniversite Cad. No: 14 Daire: 5"
+    },
+    "deliveryTime": "Hemen",
+    "paymentMethod": "Kapıda Kredi Kartı",
+    "orderNote": "Kapıda arayabilirsiniz.",
+    "couponCode": "YENI20",
+    "subtotal": 1130,
+    "tax": 113,
+    "discount": 226,
+    "total": 1017
+  },
+  {
+    "id": "ord-1002",
+    "orderNumber": "RS-2026-4905",
+    "date": "2026-11-24T13:15:00",
+    "status": "Yolda",
+    "items": [
+      {
+        "productId": 9,
+        "name": "Pizza Margherita",
+        "image": "/images/products/margherita.jpg",
+        "quantity": 1,
+        "size": "Büyük (36 cm)",
+        "extras": ["Taze Roka & Parmesan"],
+        "note": "",
+        "price": 400
+      },
+      {
+        "productId": 21,
+        "name": "Fıstıklı Künefe",
+        "image": "/images/products/kunefe.jpg",
+        "quantity": 1,
+        "size": "Tek Kişilik",
+        "extras": ["Kaymak"],
+        "note": "Şerbeti hafif olsun",
+        "price": 260
+      }
+    ],
+    "address": {
+      "firstName": "Ahmet",
+      "lastName": "Yılmaz",
+      "phone": "0500 000 00 01",
+      "city": "İstanbul",
+      "district": "Silivri",
+      "neighborhood": "Yeni Mahalle",
+      "fullAddress": "İstanbul Rumeli Üniversitesi Kampüsü, Mühendislik Binası"
+    },
+    "deliveryTime": "Hemen",
+    "paymentMethod": "Online Ödeme",
+    "orderNote": "",
+    "couponCode": "RUMELI50",
+    "subtotal": 660,
+    "tax": 66,
+    "discount": 50,
+    "total": 676
+  }
+]

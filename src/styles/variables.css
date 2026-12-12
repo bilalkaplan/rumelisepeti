@@ -1,0 +1,47 @@
+:root {
+  /* Clean, Realistic Food Ordering Palette */
+  --bg-page: #f7f7f8;
+  --bg-subtle: #eff0f2;
+  --bg-surface: #ffffff;
+  --bg-dark: #1c1d21;
+  --bg-overlay: rgba(20, 22, 26, 0.56);
+
+  --text-primary: #1a1c20;
+  --text-secondary: #525760;
+  --text-muted: #7b818c;
+  --text-inverse: #ffffff;
+
+  --accent-primary: #d13825;
+  --accent-primary-hover: #b52c1b;
+  --accent-primary-soft: rgba(209, 56, 37, 0.08);
+  --accent-olive: #2f6f4e;
+  --accent-gold: #b8741e;
+
+  --border-color: #e5e7eb;
+  --border-strong: #d1d5db;
+
+  --shadow-sm: 0 1px 3px rgba(16, 24, 40, 0.05);
+  --shadow-md: 0 6px 18px rgba(16, 24, 40, 0.08);
+  --shadow-lg: 0 16px 40px rgba(16, 24, 40, 0.16);
+
+  --status-success: #1f6e43;
+  --status-success-bg: #eef8f2;
+  --status-warning: #9a6116;
+  --status-warning-bg: #fef7eb;
+  --status-info: #1d5d8c;
+  --status-info-bg: #eef6fc;
+  --status-error: #b92b27;
+  --status-error-bg: #fef2f2;
+
+  --font-display: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+  --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+
+  --container-width: 1140px;
+  --nav-height: 66px;
+  --radius-sm: 6px;
+  --radius-md: 10px;
+  --radius-lg: 14px;
+  --radius-full: 9999px;
+
+  --transition-fast: 0.16s ease;
+}

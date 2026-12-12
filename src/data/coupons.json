@@ -1,0 +1,34 @@
+[
+  {
+    "code": "YENI20",
+    "discountType": "percentage",
+    "discountValue": 20,
+    "minOrderAmount": 0,
+    "isActive": true,
+    "description": "İlk siparişlere özel tüm menüde %20 indirim"
+  },
+  {
+    "code": "RUMELI50",
+    "discountType": "fixed",
+    "discountValue": 50,
+    "minOrderAmount": 300,
+    "isActive": true,
+    "description": "300 TL ve üzeri siparişlerde anında 50 TL indirim"
+  },
+  {
+    "code": "TATLI15",
+    "discountType": "percentage",
+    "discountValue": 15,
+    "minOrderAmount": 200,
+    "isActive": true,
+    "description": "200 TL ve üzeri siparişlerde %15 indirim"
+  },
+  {
+    "code": "YAZ10",
+    "discountType": "percentage",
+    "discountValue": 10,
+    "minOrderAmount": 150,
+    "isActive": false,
+    "description": "Süresi dolmuş sezon kampanyası"
+  }
+]
