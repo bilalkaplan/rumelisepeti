@@ -37,6 +37,9 @@ function ProductDetail({ product }) {
     return basePrice + extrasPrice;
   }, [product, selectedSize, selectedExtras]);
 
+  const rawSelectedPrice =
+    product.sizes?.find((item) => item.name === selectedSize)?.price ?? product.price;
+  const discountedSelectedPrice = getDiscountedPrice(rawSelectedPrice, product.discount);
   const totalPrice = unitPrice * quantity;
 
   const handleAddToCart = () => {
@@ -98,6 +101,12 @@ function ProductDetail({ product }) {
         <div className="detail-panel">
           <span className="product-card-cat">{product.category}</span>
           <h1>{product.name}</h1>
+          <div className="detail-price-row">
+            <span className="detail-price-current">{discountedSelectedPrice} TL</span>
+            {product.discount > 0 && (
+              <span className="price-old">{rawSelectedPrice} TL</span>
+            )}
+          </div>
           <p className="detail-desc">{product.description}</p>
 
           {/* Porsiyon Seçimi */}

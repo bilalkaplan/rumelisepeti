@@ -9,6 +9,12 @@ import Loader from '../ui/Loader';
 
 const PHONE_REGEX = /^(05\d{9}|5\d{9}|\+905\d{9})$/;
 
+function getMinDateTimeValue() {
+  const now = new Date();
+  now.setMinutes(now.getMinutes() - now.getTimezoneOffset());
+  return now.toISOString().slice(0, 16);
+}
+
 function CheckoutForm() {
   const navigate = useNavigate();
   const { cartItems, subtotal, tax, discount, total, appliedCoupon, placeOrder } = useCart();
@@ -61,8 +67,12 @@ function CheckoutForm() {
       nextErrors.fullAddress = 'Lütfen en az 10 karakterlik açık adres girin.';
     }
 
-    if (values.deliveryTime === 'scheduled' && !values.scheduledDateTime) {
-      nextErrors.scheduledDateTime = 'Lütfen ileri teslimat tarih ve saatini seçin.';
+    if (values.deliveryTime === 'scheduled') {
+      if (!values.scheduledDateTime) {
+        nextErrors.scheduledDateTime = 'Lütfen ileri teslimat tarih ve saatini seçin.';
+      } else if (new Date(values.scheduledDateTime).getTime() <= Date.now()) {
+        nextErrors.scheduledDateTime = 'Teslimat zamanı şu andan ileri bir tarih olmalıdır.';
+      }
     }
 
     return nextErrors;
@@ -206,6 +216,7 @@ function CheckoutForm() {
                 id="chk-datetime"
                 name="scheduledDateTime"
                 type="datetime-local"
+                min={getMinDateTimeValue()}
                 className={`form-input ${errors.scheduledDateTime ? 'has-error' : ''}`}
                 value={values.scheduledDateTime}
                 onChange={handleChange}
